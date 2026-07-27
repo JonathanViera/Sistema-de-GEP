@@ -2,32 +2,26 @@
 import React from 'react';
 import Image from 'next/image';
 
-import { 
-  
-
-
-  TrendingUp, 
-  
-  Briefcase, 
-  AlertCircle, 
-  Clock, 
-  Users, 
-  Flame, 
-  Calendar, 
+import {
+  TrendingUp,
+  Briefcase,
+  AlertCircle,
+  Clock,
+  Users,
+  Flame,
+  Calendar,
   LogOut,
   ChevronRight,
   MapPin,
   Laptop,
-
-
   ChartNoAxesCombined,
   Timeline,
   MessageSquareText,
   MessageCircleWarning,
   Bell,
-
-
 } from 'lucide-react';
+
+
 import { ResponsiveContainer, LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip } from 'recharts';
 
 const chartData = [
@@ -43,50 +37,7 @@ const chartData = [
 export default function Dashboard() {
   return (
     <div className="dashboard-container">
-      {/* Background decorativo */}
-      <div className="dashboard-bg-wave">
-        <svg className="w-full h-full" xmlns="http://www.w3.org/2000/svg">
-          <path d="M 0 200 C 300 150, 400 350, 800 300 C 1200 250, 1300 450, 1920 350 L 1920 1080 L 0 1080 Z" fill="#4f46e5" />
-        </svg>
-      </div>
-
-      <div className="dashboard-content">
-        
-        {/* --- NAVBAR --- */}
-        <header className="navbar-header">
-          <div className="flex items-center gap-2">
-<Image 
-  src="/imagens/logoFocus.jpeg" 
-  alt="Logótipo do SisGep" 
-  width={24}                     
-  height={24}                     
-  className="rounded-md object-contain" 
-/>
-            <div className = "navbar-logo-name">
-            <span className="navbar-logo-text"></span>
-              FOCUS <span className="navbar-logo-sub">CONSULTORIA</span>
-            </div>
-          </div>
-
-          <nav className="navbar-links">
-            <a href="#" className="navbar-link-item"><ChartNoAxesCombined /> Métricas</a>
-            <a href="#" className="navbar-link-item"><Calendar /> Plantões</a>
-            <a href="#" className="navbar-link-item"><MessageSquareText /> Justificativas</a>
-            <a href="#" className="navbar-link-item"><AlertCircle /> Denúncias</a>
-            <a href="#" className="navbar-link-item"><Bell /> Notificações</a>
-          </nav>
-
-          <div className="navbar-user-area">
-            <div className="navbar-user-badge">
-              <span className="navbar-avatar">AC</span>
-              <span className="navbar-username">Ana</span>
-            </div>
-            <button className="navbar-logout-btn">
-              <LogOut size={18} />
-            </button>
-          </div>
-        </header>
-
+      <div className="dashboard-content mt-8 md:mt-10">
         {/* --- SAUDAÇÃO --- */}
         <section className="greeting-section">
           <span className="greeting-subtitle">Painel de Desempenho</span>

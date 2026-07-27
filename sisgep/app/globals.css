@@ -1,3 +1,4 @@
+
 @import "tailwindcss";
 
 /* ==========================================
@@ -20,22 +21,35 @@
   @apply shadow-lg shadow-black/5;
 }
 .dashboard-container {
-  @apply min-h-screen bg-[#dce7f6] text-slate-700 font-sans p-6 relative overflow-hidden;
+  @apply bg-[#dce7f6] min-h-screen text-slate-700 font-sans p-6 relative overflow-hidden;
 }
 
 .dashboard-bg-wave {
   @apply absolute inset-0 opacity-10 pointer-events-none;
 }
 
-.dashboard-content {
-  @apply max-w-7xl mx-auto relative z-10 space-y-8;
-}
+
 
 /* --- HEADER / NAVBAR --- */
-.navbar-header {
-  @apply bg-white/80 backdrop-blur-md rounded-full px-6 py-3 flex items-center  px-1 shadow-sm;
-}
 
+.navbar-header {
+  @apply fixed
+  top-0
+  left-1/2
+  -translate-x-1/2
+  z-50
+  w-[75%]
+  mt-3
+  rounded-full
+  bg-white/80
+  backdrop-blur-xl
+  shadow-lg
+  px-6
+  py-3
+  flex
+  items-center
+  justify-between;
+}
 .navbar-logo-box {
   @apply w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center text-white font-black text-sm;
 }
@@ -105,7 +119,7 @@
 
 /* --- GRID PRINCIPAL --- */
 .main-grid {
-  @apply grid grid-cols-1 lg:grid-cols-12 gap-6;
+  @apply grid grid-cols-1 lg:grid-cols-12 gap-10;
 }
 
 .card-chart-container {
