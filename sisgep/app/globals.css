@@ -37,7 +37,7 @@
   top-0
   left-1/2
   -translate-x-1/2
-  z-50
+  z-30
   w-[75%]
   mt-3
   rounded-full
@@ -119,7 +119,7 @@
 
 /* --- GRID PRINCIPAL --- */
 .main-grid {
-  @apply grid grid-cols-1 lg:grid-cols-12 gap-10;
+  @apply grid grid-cols-1 lg:grid-cols-12 gap-10 pt-0;
 }
 
 .card-chart-container {
@@ -127,15 +127,15 @@
 }
 
 .chart-header-stats {
-  @apply flex items-center gap-1 text-emerald-500 font-bold text-sm;
+  @apply flex items-center gap-1 text-emerald-500 font-bold text-sm font-medium;
 }
 
 .chart-stat-label {
-  @apply text-[10px] text-slate-400 font-medium;
+  @apply text-[20px] text-slate-400 font-medium;
 }
 
 .chart-stat-date {
-  @apply text-[9px] text-slate-300;
+  @apply text-[20px] text-slate-600 font-medium;
 }
 
 .chart-main-value {

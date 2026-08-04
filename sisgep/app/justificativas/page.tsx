@@ -91,14 +91,13 @@ export default function Justificativas() {
                   <option>Saída Antecipada</option>
                   <option>Outro</option>
                 </select>
-                <ChevronDown size={18} className="absolute right-5 top-1/2 -translate-y-1/2 text-gray-500" />
+                
               </div>
             </div>
             <div className="mb-6">
               <label className="block text-sm font-semibold mb-2 text-gray-600">Data</label>
               <div className="relative">
                 <input type="date" className="w-full rounded-full bg-white px-5 py-3 shadow-sm border border-gray-200 outline-none focus:border-blue-500" />
-                <Calendar size={18} className="absolute right-5 top-1/2 -translate-y-1/2 text-gray-500 pointer-events-none" />
               </div>
             </div>
             <div className="mb-6">

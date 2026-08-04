@@ -36,10 +36,10 @@ const chartData = [
 
 export default function Dashboard() {
   return (
-    <div className="dashboard-container">
-      <div className="dashboard-content mt-8 md:mt-10">
+    <div className="dashboard-container pt-20">
+      <div className="dashboard-content mt-8 md:mt-10 ">
         {/* --- SAUDAÇÃO --- */}
-        <section className="greeting-section">
+        <section className="greeting-section pt-6">
           <span className="greeting-subtitle">Painel de Desempenho</span>
           <h1 className="greeting-title">
             Olá, Ana <span className="greeting-emoji">🐬</span>
@@ -48,18 +48,18 @@ export default function Dashboard() {
         </section>
 
         {/* --- GRID DE CARDS --- */}
-        <main className="main-grid">
+        <main className="main-grid" >
           
           {/* Gráfico */}
-          <section className="card-chart-container">
+          <section className="card-chart-container ">
             <div className="space-y-4">
               <div>
                 <div className="chart-header-stats">
-                  <TrendingUp size={16} />
+                  <TrendingUp size={20} />
                   <span>+4 m</span>
                 </div>
-                <p className="chart-stat-label">Metragem do mês</p>
-                <p className="chart-stat-date">Abr/2026</p>
+                <label className="chart-stat-label">Metragem do mês: </label>
+                <label className="chart-stat-date">Abr/2026</label>
               </div>
               <h2 className="chart-main-value">24 m</h2>
             </div>
@@ -125,6 +125,7 @@ export default function Dashboard() {
             </section>
 
           </div>
+          
         </main>
 
         {/*RODAPÉ */}
@@ -198,6 +199,22 @@ export default function Dashboard() {
         </section>
 
       </div>
+
+
+
+
+<footer className="relative z-10 mt-10 pb-8">
+        <div className="max-w-7xl mx-auto px-6">
+          <div className="rounded-3xl bg-white/40 backdrop-blur-lg border border-white/40 py-5 px-8 flex flex-col md:flex-row items-center justify-between gap-3">
+            <p className="text-gray-600 text-sm">© 2026 Focus • Sistema de Justificativas</p>
+            <div className="flex gap-6 text-sm text-gray-500">
+              <button className="hover:text-blue-700 transition">Política de Privacidade</button>
+              <button className="hover:text-blue-700 transition">Termos de Uso</button>
+              <button className="hover:text-blue-700 transition">Suporte</button>
+            </div>
+          </div>
+        </div>
+      </footer>
     </div>
   );
 }
